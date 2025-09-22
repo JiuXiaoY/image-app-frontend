@@ -1,0 +1,18 @@
+// @ts-ignore
+/* eslint-disable */
+// API 更新时间：
+// API 唯一标识：
+import * as appController from './appController'
+import * as chatHistoryController from './chatHistoryController'
+import * as basicErrorController from './basicErrorController'
+import * as healthController from './healthController'
+import * as staticResourceController from './staticResourceController'
+import * as userController from './userController'
+export default {
+  appController,
+  chatHistoryController,
+  basicErrorController,
+  healthController,
+  staticResourceController,
+  userController,
+}
