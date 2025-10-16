@@ -53,7 +53,13 @@ import { useRouter } from 'vue-router'
 import { type MenuProps, message } from 'ant-design-vue'
 import { useLoginUserStore } from '@/stores/loginUser.ts'
 import { userLogoutUsingPost } from '@/api/userController.ts'
-import { LogoutOutlined, HomeOutlined } from '@ant-design/icons-vue'
+import {
+  LogoutOutlined,
+  HomeOutlined,
+  BulbOutlined,
+  UserOutlined,
+  AppstoreOutlined,
+} from '@ant-design/icons-vue'
 import logoUrl from '@/assets/logo.png'
 
 const loginUserStore = useLoginUserStore()
@@ -61,12 +67,18 @@ const router = useRouter()
 // 当前选中菜单
 const selectedKeys = ref<string[]>(['/'])
 // 监听路由变化，更新当前选中菜单
-router.afterEach((to, from, next) => {
+router.afterEach((to) => {
   selectedKeys.value = [to.path]
 })
 
 // 菜单配置项
 const originItems = [
+  {
+    key: '/intro',
+    icon: () => h(BulbOutlined),
+    label: '网站介绍',
+    title: '网站介绍',
+  },
   {
     key: '/',
     icon: () => h(HomeOutlined),
@@ -75,11 +87,13 @@ const originItems = [
   },
   {
     key: '/admin/userManage',
+    icon: () => h(UserOutlined),
     label: '用户管理',
     title: '用户管理',
   },
   {
     key: '/admin/appManage',
+    icon: () => h(AppstoreOutlined),
     label: '应用管理',
     title: '应用管理',
   },

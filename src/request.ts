@@ -3,7 +3,7 @@ import { message } from 'ant-design-vue'
 
 // 创建 Axios 实例
 const myAxios = axios.create({
-  baseURL: 'http://43.139.89.14:8123',
+  baseURL: 'http://localhost:8123',
   timeout: 60000,
   withCredentials: true,
 })

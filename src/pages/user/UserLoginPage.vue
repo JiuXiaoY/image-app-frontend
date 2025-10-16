@@ -4,7 +4,7 @@
     <div class="desc">不写一行代码，生成完整应用</div>
     <a-form :model="formState" name="basic" autocomplete="off" @finish="handleSubmit">
       <a-form-item name="userAccount" :rules="[{ required: true, message: '请输入账号' }]">
-        <a-input v-model:value="formState.userAccount" placeholder="请输入账号" />
+        <a-input v-model:value="formState.userAccount" placeholder="测试账号：3163442367" />
       </a-form-item>
       <a-form-item
         name="userPassword"
@@ -13,7 +13,7 @@
           { min: 8, message: '密码不能小于 8 位' },
         ]"
       >
-        <a-input-password v-model:value="formState.userPassword" placeholder="请输入密码" />
+        <a-input-password v-model:value="formState.userPassword" placeholder="密码：12345678" />
       </a-form-item>
       <div class="tips">
         没有账号？
@@ -53,7 +53,7 @@ const handleSubmit = async (values: any) => {
     message.success('登录成功')
     await router.push({
       path: '/',
-      replace: true
+      replace: true,
     })
   } else {
     message.error('登录失败，' + res.data.message)
