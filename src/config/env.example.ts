@@ -4,10 +4,10 @@
  * 在项目根目录创建 .env.local 或 .env.development 文件，并添加以下配置：
  *
  * # 应用部署域名
- * VITE_DEPLOY_DOMAIN=http://43.139.89.14
+ * VITE_DEPLOY_DOMAIN=http://101.33.253.144
  *
  * # API 基础地址
- * VITE_API_BASE_URL=http://43.139.89.14:8123/api
+ * VITE_API_BASE_URL=http://101.33.253.144:8123/api
  *
  * 生产环境可以创建 .env.production 文件：
  *

@@ -74,12 +74,6 @@ router.afterEach((to) => {
 // 菜单配置项
 const originItems = [
   {
-    key: '/intro',
-    icon: () => h(BulbOutlined),
-    label: '网站介绍',
-    title: '网站介绍',
-  },
-  {
     key: '/',
     icon: () => h(HomeOutlined),
     label: '主页',
